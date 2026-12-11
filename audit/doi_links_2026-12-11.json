@@ -1,0 +1,6020 @@
+{
+  "date": "2026-12-11",
+  "new_doi_links": 75,
+  "removed_preprint_and_file_links": 70,
+  "doi_link_count": 106,
+  "unresolved": [
+    {
+      "n": 1,
+      "title": "Maximum principle preserving nonlocal diffusion model with Dirichlet boundary condition",
+      "status": "accepted"
+    },
+    {
+      "n": 2,
+      "title": "BlinDNO: A Distributional Neural Operator for Dynamical System Reconstruction from Time-Label-Free data",
+      "status": "accepted"
+    },
+    {
+      "n": 7,
+      "title": "Ultrasound Tomography of Musculoskeletal Tissues with Generative Neural Physics",
+      "status": "DOI not confirmed"
+    },
+    {
+      "n": 102,
+      "title": "An Unsupervised Deep Learning Approach for Real-World Image Denoising",
+      "status": "DOI not confirmed"
+    },
+    {
+      "n": 103,
+      "title": "task-oriented feature distillation",
+      "status": "DOI not confirmed"
+    },
+    {
+      "n": 104,
+      "title": "Interpolation between Residual and Non-Residual Networks",
+      "status": "DOI not confirmed"
+    },
+    {
+      "n": 106,
+      "title": "ResNets Ensemble via the Feynman-Kac Formalism to Improve Natural and Robust Accuracies",
+      "status": "DOI not confirmed"
+    },
+    {
+      "n": 107,
+      "title": "Deep Neural Nets with Interpolating Function as Output Activation",
+      "status": "DOI not confirmed"
+    }
+  ],
+  "new_doi_evidence": [
+    {
+      "entry_title": "Asymptotically Compatible Error Bound of Finite Element Method for Nonlocal Diffusion Model with An Efficient Implementation",
+      "doi": "10.1007/s10915-026-03270-3",
+      "title": "Asymptotically Compatible Error Bound of Finite Element Method for Nonlocal Diffusion Model with an Efficient Implementation",
+      "authors": [
+        {
+          "given": "Yanzun",
+          "family": "Meng",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Scientific Computing"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            10
+          ]
+        ]
+      },
+      "source_file": "011.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s10915-026-03270-3"
+    },
+    {
+      "entry_title": "An FDM-sFEM scheme on time-space manifolds and its superconvergence analysis",
+      "doi": "10.1007/s10915-026-03249-0",
+      "title": "An FDM-sFEM Scheme on Time-Space Manifolds and Its Superconvergence Analysis",
+      "authors": [
+        {
+          "given": "Chengrun",
+          "family": "Jiang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9674-6143",
+          "authenticated-orcid": false,
+          "given": "Guozhi",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hailong",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Scientific Computing"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            19
+          ]
+        ]
+      },
+      "source_file": "013-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s10915-026-03249-0"
+    },
+    {
+      "entry_title": "When surface evolution meets Fokker-Planck equation: a novel tangential velocity model for uniform parametrization",
+      "doi": "10.1016/j.jcp.2025.114604",
+      "title": "When surface evolution meets Fokker-Planck equation: A novel tangential velocity model for uniform parametrization",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5584-5348",
+          "authenticated-orcid": false,
+          "given": "Jiangong",
+          "family": "Pan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9674-6143",
+          "authenticated-orcid": false,
+          "given": "Guozhi",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7621-2315",
+          "authenticated-orcid": false,
+          "given": "Hailong",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "source_file": "014-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.jcp.2025.114604"
+    },
+    {
+      "entry_title": "Deep Learning with Data Privacy via Residual Perturbation",
+      "doi": "10.1109/tpami.2025.3637239",
+      "title": "Deep Learning With Data Privacy via Residual Perturbation",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0009-0003-0193-6978",
+          "authenticated-orcid": false,
+          "given": "Wenqi",
+          "family": "Tao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1728-7314",
+          "authenticated-orcid": false,
+          "given": "Huaming",
+          "family": "Ling",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4848-4791",
+          "authenticated-orcid": false,
+          "given": "Bao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics and Scientific Computing and Imaging Institute, University of Utah, Salt Lake City, UT, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "source_file": "016-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tpami.2025.3637239"
+    },
+    {
+      "entry_title": "A seamless local-nonlocal coupling diffusion model with H1 vanishing nonlocality convergence",
+      "doi": "10.1111/sapm.70147",
+      "title": "A Seamless Local‐Nonlocal Coupling Diffusion Model With\n                    <i>H</i>\n                    <sup>1</sup>\n                    Vanishing Nonlocality Convergence",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-5418-0040",
+          "authenticated-orcid": false,
+          "given": "Yanzun",
+          "family": "Meng",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences Tsinghua University Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center Tsinghua University Beijing China"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Studies in Applied Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11
+          ]
+        ]
+      },
+      "source_file": "017-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1111/sapm.70147"
+    },
+    {
+      "entry_title": "Winding Clearness for Differentiable Point Cloud Optimization",
+      "doi": "10.1016/j.cad.2025.103930",
+      "title": "Winding clearness for differentiable point cloud optimization",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7873-5977",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-4307-9867",
+          "authenticated-orcid": false,
+          "given": "Yueji",
+          "family": "Ma",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8452-8723",
+          "authenticated-orcid": false,
+          "given": "Shiqing",
+          "family": "Xin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2284-3952",
+          "authenticated-orcid": false,
+          "given": "Wenping",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0158-7670",
+          "authenticated-orcid": false,
+          "given": "Bailin",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5176-9202",
+          "authenticated-orcid": false,
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computer-Aided Design"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            11
+          ]
+        ]
+      },
+      "source_file": "019-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.cad.2025.103930"
+    },
+    {
+      "entry_title": "Solving Unbalanced Optimal Transport on Point Cloud by Tangent Radial Basis Function Method",
+      "doi": "10.1016/j.camwa.2025.07.015",
+      "title": "Solving unbalanced optimal transport on point cloud by tangent radial basis function method",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5584-5348",
+          "authenticated-orcid": false,
+          "given": "Jiangong",
+          "family": "Pan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Wan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenlong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computers &amp; Mathematics with Applications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10
+          ]
+        ]
+      },
+      "source_file": "020-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.camwa.2025.07.015"
+    },
+    {
+      "entry_title": "Anisotropic Gauss Reconstruction and Global Orientation with Octree-based Acceleration",
+      "doi": "10.1111/cgf.70199",
+      "title": "Anisotropic Gauss Reconstruction and Global Orientation with Octree‐based Acceleration",
+      "authors": [
+        {
+          "given": "Yueji",
+          "family": "Ma",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences Tsinghua University  Beijing China"
+            },
+            {
+              "name": "Yau Mathematical Sciences Center Tsinghua University  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jialu",
+          "family": "Shen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences Tsinghua University  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanzun",
+          "family": "Meng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences Tsinghua University  Beijing China"
+            },
+            {
+              "name": "Yau Mathematical Sciences Center Tsinghua University  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Software Tsinghua University  Beijing China"
+            },
+            {
+              "name": "School of Mathematical Sciences University of Science and Technology of China  Hefei China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center Tsinghua University  Beijing China"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Software Tsinghua University  Beijing China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computer Graphics Forum"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            8
+          ]
+        ]
+      },
+      "source_file": "022-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1111/cgf.70199"
+    },
+    {
+      "entry_title": "CryoPROS: Correcting Misalignment Caused by Preferred Orientation Using AI-generated Auxiliary Particles",
+      "doi": "10.1038/s41467-025-59797-w",
+      "title": "CryoPROS: Correcting misalignment caused by preferred orientation using AI-generated auxiliary particles",
+      "authors": [
+        {
+          "given": "Hui",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dihan",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qiurong",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nieng",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Han",
+          "family": "Peng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7803-7821",
+          "authenticated-orcid": false,
+          "given": "Qi",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3797-6870",
+          "authenticated-orcid": false,
+          "given": "Ying",
+          "family": "Peng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9054-3313",
+          "authenticated-orcid": false,
+          "given": "Zhaofeng",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3603-3966",
+          "authenticated-orcid": false,
+          "given": "Mingxu",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Nature Communications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            16
+          ]
+        ]
+      },
+      "source_file": "023-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-025-59797-w"
+    },
+    {
+      "entry_title": "A network based approach for unbalanced optimal transport on surfaces",
+      "doi": "10.4208/cicp.oa-2024-0173",
+      "title": "A Network Based Approach for Unbalanced Optimal Transport on Surfaces",
+      "authors": [
+        {
+          "given": "Jiangong",
+          "family": "Pan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Wan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/04qr5t414",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "School of Mathematics and Physic, North China Electric Power University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuejin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chenlong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Yau Mathematical Sciences Center,, Tsinghua University, Beijing, China"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Yau Mathematical Sciences Center,, Tsinghua University, Beijing, China"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            8,
+            23
+          ]
+        ]
+      },
+      "source_file": "025-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4208/cicp.oa-2024-0173"
+    },
+    {
+      "entry_title": "Convection-Diffusion Equation: A Theoretically Certified Framework for Neural Networks",
+      "doi": "10.1109/tpami.2025.3540310",
+      "title": "Convection-Diffusion Equation: A Theoretically Certified Framework for Neural Networks",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0550-9442",
+          "authenticated-orcid": false,
+          "given": "Tangjun",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            5
+          ]
+        ]
+      },
+      "source_file": "026-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tpami.2025.3540310"
+    },
+    {
+      "entry_title": "Gradient enhanced ADMM Algorithm for dynamic optimal transport on surfaces",
+      "doi": "10.1016/j.jcp.2025.113805",
+      "title": "Gradient enhanced ADMM algorithm for dynamic optimal transport on surfaces",
+      "authors": [
+        {
+          "given": "Guozhi",
+          "family": "Dong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hailong",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Chengrun",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            4
+          ]
+        ]
+      },
+      "source_file": "027-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.jcp.2025.113805"
+    },
+    {
+      "entry_title": "Discontinuous Galerkin methods for the Laplace-Beltrami operator on point clouds",
+      "doi": "10.1007/s11425-024-2358-5",
+      "title": "Discontinuous Galerkin methods for the Laplace-Beltrami operator on point clouds",
+      "authors": [
+        {
+          "given": "Guozhi",
+          "family": "Dong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hailong",
+          "family": "Guo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Science China Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            21
+          ]
+        ]
+      },
+      "source_file": "028-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s11425-024-2358-5"
+    },
+    {
+      "entry_title": "Γ-convergence of Nonlocal Dirichlet Energies with Penalty Formulations of Dirichlet Boundary Data",
+      "doi": "10.1137/23m1604746",
+      "title": "\\({\\varGamma }\\)-Convergence of Nonlocal Dirichlet Energies with Penalty Formulations of Dirichlet Boundary Data",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-2551-7853",
+          "authenticated-orcid": true,
+          "given": "Weiye",
+          "family": "Gan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, 100084, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1067-8937",
+          "authenticated-orcid": true,
+          "given": "Qiang",
+          "family": "Du",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Applied Physics and Applied Mathematics and Data Science Institute, Columbia University, New York, NY 10027 USA."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": true,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Corresponding author. Yau Mathematical Sciences Center, Tsinghua University, Beijing, 100084, China, and Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing, 101408, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "SIAM Journal on Mathematical Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            12
+          ]
+        ]
+      },
+      "source_file": "030-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/23m1604746"
+    },
+    {
+      "entry_title": "CryoTRANS: Predicting High-resolution Maps of Rare Conformations from Self-supervised Trajectories in Cryo-EM",
+      "doi": "10.1038/s42003-024-06739-9",
+      "title": "CryoTRANS: predicting high-resolution maps of rare conformations from self-supervised trajectories in cryo-EM",
+      "authors": [
+        {
+          "given": "Xiao",
+          "family": "Fan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1719-5353",
+          "authenticated-orcid": false,
+          "given": "Qi",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hui",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianying",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lili",
+          "family": "Ju",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3603-3966",
+          "authenticated-orcid": false,
+          "given": "Mingxu",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications Biology"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            8,
+            27
+          ]
+        ]
+      },
+      "source_file": "031.json",
+      "source_url": "https://api.crossref.org/works/10.1038/s42003-024-06739-9"
+    },
+    {
+      "entry_title": "Fast and Globally Consistent Normal Orientation based on the Winding Number Normal Consistency",
+      "doi": "10.1145/3687895",
+      "title": "Fast and Globally Consistent Normal Orientation based on the Winding Number Normal Consistency",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8906-657X",
+          "authenticated-orcid": false,
+          "given": "Siyou",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3215-0225",
+          "authenticated-orcid": false,
+          "given": "Yebin",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "ACM Transactions on Graphics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            19
+          ]
+        ]
+      },
+      "source_file": "032-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1145/3687895"
+    },
+    {
+      "entry_title": "Flipping-based Iterative Surface Reconstruction for Unoriented Points",
+      "doi": "10.1016/j.cagd.2024.102315",
+      "title": "Flipping-based iterative surface reconstruction for unoriented points",
+      "authors": [
+        {
+          "given": "Yueji",
+          "family": "Ma",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yanzun",
+          "family": "Meng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computer Aided Geometric Design"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            6
+          ]
+        ]
+      },
+      "source_file": "033-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.cagd.2024.102315"
+    },
+    {
+      "entry_title": "NSNO: Neumann Series Neural Operator for Solving Helmholtz Equations in Inhomogeneous Medium",
+      "doi": "10.1007/s11424-024-3294-x",
+      "title": "NSNO: Neumann Series Neural Operator for Solving Helmholtz Equations in Inhomogeneous Medium",
+      "authors": [
+        {
+          "given": "Fukai",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ziyang",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guochang",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junqing",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Systems Science and Complexity"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            25
+          ]
+        ]
+      },
+      "source_file": "036.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s11424-024-3294-x"
+    },
+    {
+      "entry_title": "Diffusion Mechanism in Residual Neural Network: Theory and Applications",
+      "doi": "10.1109/tpami.2023.3272341",
+      "title": "Diffusion Mechanism in Residual Neural Network: Theory and Applications",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0550-9442",
+          "authenticated-orcid": false,
+          "given": "Tangjun",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0426-2740",
+          "authenticated-orcid": false,
+          "given": "Zehao",
+          "family": "Dou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Statistics and Data Science, Yale University, New Haven, CT, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "source_file": "037-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tpami.2023.3272341"
+    },
+    {
+      "entry_title": "Fast Non-Line-of-Sight Imaging With Hybrid Super-Resolution Network Over 18 m",
+      "doi": "10.1109/tci.2024.3463964",
+      "title": "Fast Non-Line-of-Sight Imaging With Hybrid Super-Resolution Network Over 18 m",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0406-1770",
+          "authenticated-orcid": false,
+          "given": "Leping",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Precision Instrument, State Key Laboratory of Precision Space-Time Information Sensing Technology, Ministry of Education, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3507-0338",
+          "authenticated-orcid": false,
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yi",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Precision Instrument, State Key Laboratory of Precision Space-Time Information Sensing Technology, Ministry of Education, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ziyu",
+          "family": "Zhan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Precision Instrument, State Key Laboratory of Precision Space-Time Information Sensing Technology, Ministry of Education, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2204-7235",
+          "authenticated-orcid": false,
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1758-1561",
+          "authenticated-orcid": false,
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Precision Instrument, State Key Laboratory of Precision Space-Time Information Sensing Technology, Ministry of Education, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Computational Imaging"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "source_file": "038-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tci.2024.3463964"
+    },
+    {
+      "entry_title": "A minority of final stacks yields superior amplitude in single-particle cryo-EM",
+      "doi": "10.1038/s41467-023-43555-x",
+      "title": "A minority of final stacks yields superior amplitude in single-particle cryo-EM",
+      "authors": [
+        {
+          "given": "Jianying",
+          "family": "Zhu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qi",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hui",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3603-3966",
+          "authenticated-orcid": false,
+          "given": "Mingxu",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1201-1212",
+          "authenticated-orcid": false,
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Nature Communications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            10
+          ]
+        ]
+      },
+      "source_file": "039-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-023-43555-x"
+    },
+    {
+      "entry_title": "Non-line-of-sight imaging with arbitrary illumination and detection pattern",
+      "doi": "10.1038/s41467-023-38898-4",
+      "title": "Non-line-of-sight imaging with arbitrary illumination and detection pattern",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4267-0371",
+          "authenticated-orcid": false,
+          "given": "Xintong",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3507-0338",
+          "authenticated-orcid": false,
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Leping",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1758-1561",
+          "authenticated-orcid": false,
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2204-7235",
+          "authenticated-orcid": false,
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Nature Communications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            3
+          ]
+        ]
+      },
+      "source_file": "041-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1038/s41467-023-38898-4"
+    },
+    {
+      "entry_title": "Point normal orientation and surface reconstruction by incorporating isovalue constraints to Poisson equation",
+      "doi": "10.1016/j.cagd.2023.102195",
+      "title": "Point normal orientation and surface reconstruction by incorporating isovalue constraints to Poisson equation",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7873-5977",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Siyu",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bailin",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computer Aided Geometric Design"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "source_file": "042.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.cagd.2023.102195"
+    },
+    {
+      "entry_title": "Alternately denoising and reconstructing unoriented point sets",
+      "doi": "10.1016/j.cag.2023.08.011",
+      "title": "Alternately denoising and reconstructing unoriented point sets",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7873-5977",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computers &amp; Graphics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            11
+          ]
+        ]
+      },
+      "source_file": "043-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.cag.2023.08.011"
+    },
+    {
+      "entry_title": "A Scalable Deep Learning Approach for Solving High-dimensional Dynamic Optimal Transport",
+      "doi": "10.1137/22m1490831",
+      "title": "A Scalable Deep Learning Approach for Solving High-Dimensional Dynamic Optimal Transport",
+      "authors": [
+        {
+          "given": "Wei",
+          "family": "Wan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Mathematics and Physics, North China Electric Power University, Beijing, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuejin",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing 100084, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing 100084, China, and Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing 101408, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Dong",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Beijing International Center for Mathematical Research and Center for Machine Learning Research, Peking University, Beijing, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": true,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing 100084, China, and Yanqi Lake Beijing Institute of Mathematical Sciences and Applications, Beijing 101408, China."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "SIAM Journal on Scientific Computing"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            8,
+            1
+          ]
+        ]
+      },
+      "source_file": "044.json",
+      "source_url": "https://api.crossref.org/works/10.1137/22m1490831"
+    },
+    {
+      "entry_title": "Efficient numerical simulation of Cahn-Hilliard type models by a dimension splitting method",
+      "doi": "10.1016/j.camwa.2023.01.037",
+      "title": "Efficient numerical simulation of Cahn-Hilliard type models by a dimension splitting method",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0716-2593",
+          "authenticated-orcid": false,
+          "given": "Xufeng",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xinlong",
+          "family": "Feng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computers &amp; Mathematics with Applications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            4
+          ]
+        ]
+      },
+      "source_file": "045-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.camwa.2023.01.037"
+    },
+    {
+      "entry_title": "BI-GreenNet: Learning Green's functions by boundary integral network",
+      "doi": "10.1007/s40304-023-00338-6",
+      "title": "BI-GreenNet: Learning Green’s Functions by Boundary Integral Network",
+      "authors": [
+        {
+          "given": "Guochang",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Fukai",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pipi",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiang",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junqing",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jun",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Mathematics and Statistics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            3,
+            16
+          ]
+        ]
+      },
+      "source_file": "046-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s40304-023-00338-6"
+    },
+    {
+      "entry_title": "Surface Reconstruction from Point Clouds without Normals by Parametrizing the Gauss Formula",
+      "doi": "10.1145/3554730",
+      "title": "Surface Reconstruction from Point Clouds without Normals by Parametrizing the Gauss Formula",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8906-657X",
+          "authenticated-orcid": false,
+          "given": "Siyou",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7873-5977",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, China and Yanqi Lake Beijing Institute of Mathematical Sciences and Applications (BIMSA), Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5176-9202",
+          "authenticated-orcid": false,
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University, China and Beijing National Research Center for Information Science and Technology (BNRIST), Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "ACM Transactions on Graphics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            18
+          ]
+        ]
+      },
+      "source_file": "048-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1145/3554730"
+    },
+    {
+      "entry_title": "Fast non-line-of-sight imaging based on first photon event stamping",
+      "doi": "10.1364/ol.446079",
+      "title": "Fast non-line-of-sight imaging based on first photon event stamping",
+      "authors": [
+        {
+          "given": "Zhupeng",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            },
+            {
+              "name": "Key Laboratory of Photonic Control Technology (Tsinghua University)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xintong",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            },
+            {
+              "name": "Yanqi Lake Beijing Institute of Mathematical Sciences and Applications"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1758-1561",
+          "authenticated-orcid": true,
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            },
+            {
+              "name": "Key Laboratory of Photonic Control Technology (Tsinghua University)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Optics Letters"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            4
+          ]
+        ]
+      },
+      "source_file": "052.json",
+      "source_url": "https://api.crossref.org/works/10.1364/ol.446079"
+    },
+    {
+      "entry_title": "Learning modified indicator functions for surface reconstruction",
+      "doi": "10.1016/j.cag.2021.10.017",
+      "title": "Learning modified indicator functions for surface reconstruction",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7873-5977",
+          "authenticated-orcid": false,
+          "given": "Dong",
+          "family": "Xiao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Siyou",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5176-9202",
+          "authenticated-orcid": false,
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Computers &amp; Graphics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            2
+          ]
+        ]
+      },
+      "source_file": "053.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.cag.2021.10.017"
+    },
+    {
+      "entry_title": "Non-line-of-sight Reconstruction with Signal-object Collaborative Regularization",
+      "doi": "10.1038/s41377-021-00633-3",
+      "title": "Non-line-of-sight reconstruction with signal–object collaborative regularization",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-4267-0371",
+          "authenticated-orcid": false,
+          "given": "Xintong",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhupeng",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1758-1561",
+          "authenticated-orcid": false,
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2204-7235",
+          "authenticated-orcid": false,
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Light: Science &amp; Applications"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            24
+          ]
+        ]
+      },
+      "source_file": "054-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1038/s41377-021-00633-3"
+    },
+    {
+      "entry_title": "MAGIC: Manifold and Graph Integrative Convolutional Network for Low-Dose CT Reconstruction",
+      "doi": "10.1109/tmi.2021.3088344",
+      "title": "MAGIC: Manifold and Graph Integrative Convolutional Network for Low-Dose CT Reconstruction",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0428-1490",
+          "authenticated-orcid": false,
+          "given": "Wenjun",
+          "family": "Xia",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zexin",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongqiang",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4881-8429",
+          "authenticated-orcid": false,
+          "given": "Yan",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9300-6572",
+          "authenticated-orcid": false,
+          "given": "Hu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5660-6349",
+          "authenticated-orcid": false,
+          "given": "Yang",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiliu",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7201-2092",
+          "authenticated-orcid": false,
+          "given": "Yi",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Medical Imaging"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            12
+          ]
+        ]
+      },
+      "source_file": "055-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tmi.2021.3088344"
+    },
+    {
+      "entry_title": "Convergence of the weighted nonlocal Laplacian on random point cloud",
+      "doi": "10.4208/jcm.2104-m2020-0309",
+      "title": "Convergence of the Weighted Nonlocal Laplacian on Random Point Cloud",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03r0ha626",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematics, University of Utah, Salt Lake City, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            19
+          ]
+        ]
+      },
+      "source_file": "056-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4208/jcm.2104-m2020-0309"
+    },
+    {
+      "entry_title": "A Nonlocal Model of Elliptic Equation with Jump Coefficients on Manifold",
+      "doi": "10.4310/cms.2021.v19.n7.a6",
+      "title": "A nonlocal model of elliptic equation with jump coefficients on manifold",
+      "authors": [
+        {
+          "given": "Yajie",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Mathematical Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "source_file": "057-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4310/cms.2021.v19.n7.a6"
+    },
+    {
+      "entry_title": "CURE: Curvature Regularization For Missing Data Recovery",
+      "doi": "10.1137/19m1261845",
+      "title": "CURE: Curvature Regularization for Missing Data Recovery",
+      "authors": [
+        {
+          "given": "Bin",
+          "family": "Dong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Haocheng",
+          "family": "Ju",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yiping",
+          "family": "Lu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": true,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "SIAM Journal on Imaging Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            1
+          ]
+        ]
+      },
+      "source_file": "058.json",
+      "source_url": "https://api.crossref.org/works/10.1137/19m1261845"
+    },
+    {
+      "entry_title": "Convergence of Laplacian spectra from random samples",
+      "doi": "10.4208/jcm.2008-m2018-0232",
+      "title": "Convergence of Laplacian Spectra from Random Samples",
+      "authors": [
+        {
+          "given": "Wenqi",
+          "family": "Tao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            7,
+            1
+          ]
+        ]
+      },
+      "source_file": "059-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4208/jcm.2008-m2018-0232"
+    },
+    {
+      "entry_title": "EnResNet: ResNets Ensemble via the Feynman-Kac Formalism for Adversarial Defense and Beyond",
+      "doi": "10.1137/19m1265302",
+      "title": "EnResNet: ResNets Ensemble via the Feynman--Kac Formalism for Adversarial Defense and Beyond",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-4848-4791",
+          "authenticated-orcid": true,
+          "given": "Bao",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Binjie",
+          "family": "Yuan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stanley J.",
+          "family": "Osher",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "SIAM Journal on Mathematics of Data Science"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            1
+          ]
+        ]
+      },
+      "source_file": "060-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/19m1265302"
+    },
+    {
+      "entry_title": "Group-sparsity-based super-resolution dipole orientation mapping",
+      "doi": "10.1109/tmi.2019.2910221",
+      "title": "Group-Sparsity-Based Super-Resolution Dipole Orientation Mapping",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-6282-7367",
+          "authenticated-orcid": false,
+          "given": "Long",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Miaoyan",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xu",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Michael",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yucheng",
+          "family": "Hu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6626-4840",
+          "authenticated-orcid": false,
+          "given": "Peng",
+          "family": "Xi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Juntao",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "IEEE Transactions on Medical Imaging"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            11
+          ]
+        ]
+      },
+      "source_file": "061-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/tmi.2019.2910221"
+    },
+    {
+      "entry_title": "Nonlocal approximation of elliptic operators with anisotropic coefficients on manifold",
+      "doi": "10.4310/cms.2019.v17.n3.a11",
+      "title": "Nonlocal approximation of elliptic operators with anisotropic coefficients on manifold",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences and the Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Mathematical Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2019
+          ]
+        ]
+      },
+      "source_file": "062-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4310/cms.2019.v17.n3.a11"
+    },
+    {
+      "entry_title": "Weighted Nonlocal Total Variation in Image Processing",
+      "doi": "10.4310/maa.2019.v26.n3.a2",
+      "title": "Weighted nonlocal total variation in image processing",
+      "authors": [
+        {
+          "given": "Haohan",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics, Hong Kong University of Science and Technology, Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematical Sciences and the Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xiao-Ping",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mathematics, Hong Kong University of Science and Technology, Hong Kong"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Methods and Applications of Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2019
+          ]
+        ]
+      },
+      "source_file": "063.json",
+      "source_url": "https://api.crossref.org/works/10.4310/maa.2019.v26.n3.a2"
+    },
+    {
+      "entry_title": "Point integral method for elliptic equations with variable coefficients on point cloud",
+      "doi": "10.4208/cicp.oa-2018-0024",
+      "title": "Point Integral Method for Elliptic Equations with Variable Coefficients on Point Cloud",
+      "authors": [
+        {
+          "given": "Zhen",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Department of Mathematical Sciences Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/03cve4549",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            4
+          ]
+        ]
+      },
+      "source_file": "064-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4208/cicp.oa-2018-0024"
+    },
+    {
+      "entry_title": "Harmonic extension on the point cloud",
+      "doi": "10.1137/16m1098747",
+      "title": "Harmonic Extension on The Point Cloud",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Minghao",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Multiscale Modeling &amp; Simulation"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            1
+          ]
+        ]
+      },
+      "source_file": "066-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/16m1098747"
+    },
+    {
+      "entry_title": "Generalization of the Weighted Nonlocal Laplacian in Low Dimensional Manifold Model",
+      "doi": "10.1007/s10915-017-0549-x",
+      "title": "Generalization of the Weighted Nonlocal Laplacian in Low Dimensional Manifold Model",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stanley",
+          "family": "Osher",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Scientific Computing"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            9,
+            6
+          ]
+        ]
+      },
+      "source_file": "068-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s10915-017-0549-x"
+    },
+    {
+      "entry_title": "Noise attenuation in a low dimensional manifold",
+      "doi": "10.1190/geo2016-0509.1",
+      "title": "Noise attenuation in a low-dimensional manifold",
+      "authors": [
+        {
+          "given": "Siwei",
+          "family": "Yu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of California 1 Formerly , Department of Mathematics, Los Angeles, California, ; presently , Department of Mathematics, Harbin, . E-mail: sevenysw@126.com .",
+              "place": [
+                "USA China"
+              ]
+            },
+            {
+              "name": "Harbin Institute of Technology 1 Formerly , Department of Mathematics, Los Angeles, California, ; presently , Department of Mathematics, Harbin, . E-mail: sevenysw@126.com .",
+              "place": [
+                "USA China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stanley",
+          "family": "Osher",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of California 2 , Department of Mathematics, Los Angeles, California, . E-mail: sjo@math.ucla.edu .",
+              "place": [
+                "USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianwei",
+          "family": "Ma",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Harbin Institute of Technology 3 , Department of Mathematics, Harbin, . E-mail: jma@hit.edu.cn .",
+              "place": [
+                "China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of California 4 Formerly , Department of Mathematics, Los Angeles, California, ; presently , Department of Mathematics, Beijing, . E-mail: zqshi@math.tsinghua.edu.cn .",
+              "place": [
+                "USA China"
+              ]
+            },
+            {
+              "name": "Tsinghua University 4 Formerly , Department of Mathematics, Los Angeles, California, ; presently , Department of Mathematics, Beijing, . E-mail: zqshi@math.tsinghua.edu.cn .",
+              "place": [
+                "USA China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Geophysics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            7,
+            24
+          ]
+        ]
+      },
+      "source_file": "070.json",
+      "source_url": "https://api.crossref.org/works/10.1190/geo2016-0509.1"
+    },
+    {
+      "entry_title": "Low dimensional manifold model for image processing",
+      "doi": "10.1137/16m1058686",
+      "title": "Low Dimensional Manifold Model for Image Processing",
+      "authors": [
+        {
+          "given": "Stanley",
+          "family": "Osher",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "SIAM Journal on Imaging Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            1
+          ]
+        ]
+      },
+      "source_file": "071-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/16m1058686"
+    },
+    {
+      "entry_title": "Convergence of the point integral method for Laplace–Beltrami equation on point cloud",
+      "doi": "10.1186/s40687-017-0111-3",
+      "title": "Convergence of the point integral method for Laplace–Beltrami equation on point cloud",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Research in the Mathematical Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            6
+          ]
+        ]
+      },
+      "source_file": "072-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1186/s40687-017-0111-3"
+    },
+    {
+      "entry_title": "A Two-Level Method for Sparse Time-Frequency Representation of Multiscale Data",
+      "doi": "10.1007/s11425-016-9088-9",
+      "title": "A two-level method for sparse time-frequency representation of multiscale data",
+      "authors": [
+        {
+          "given": "ChunGuang",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "ZuoQiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Yizhao",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Science China Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            7,
+            18
+          ]
+        ]
+      },
+      "source_file": "073.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s11425-016-9088-9"
+    },
+    {
+      "entry_title": "Weighted Nonlocal Laplacian on Interpolation from Sparse Data",
+      "doi": "10.1007/s10915-017-0421-z",
+      "title": "Weighted Nonlocal Laplacian on Interpolation from Sparse Data",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stanley",
+          "family": "Osher",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Scientific Computing"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            4,
+            9
+          ]
+        ]
+      },
+      "source_file": "075.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s10915-017-0421-z"
+    },
+    {
+      "entry_title": "Point Integral Method for Solving Poisson-type Equations on Manifolds from Point Clouds with Convergence Guarantees",
+      "doi": "10.4208/cicp.111015.250716a",
+      "title": "Point Integral Method for Solving Poisson-Type Equations on Manifolds from Point Clouds with Convergence Guarantees",
+      "authors": [
+        {
+          "given": "Zhen",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jian",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Communications in Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "source_file": "076-retry.json",
+      "source_url": "https://api.crossref.org/works/10.4208/cicp.111015.250716a"
+    },
+    {
+      "entry_title": "Identification of time-varying cable tension forces based on adaptive sparse time-frequency analysis of cable vibrations",
+      "doi": "10.1002/stc.1889",
+      "title": "Identification of time-varying cable tension forces based on adaptive sparse time-frequency analysis of cable vibrations",
+      "authors": [
+        {
+          "given": "Yuequan",
+          "family": "Bao",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Computing and Mathematical Sciences; California Institute of Technology; Pasadena CA 91125 USA"
+            },
+            {
+              "name": "Key Lab of Structures Dynamic Behavior and Control of the Ministry of Education, Harbin Institute of Technology; Harbin 150090 China"
+            },
+            {
+              "name": "School of Civil Engineering; Harbin Institute of Technology; Harbin 150090 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Mathematical Sciences Center; Tsinghua University; Beijing 100084 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "James L.",
+          "family": "Beck",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Computing and Mathematical Sciences; California Institute of Technology; Pasadena CA 91125 USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hui",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Lab of Structures Dynamic Behavior and Control of the Ministry of Education, Harbin Institute of Technology; Harbin 150090 China"
+            },
+            {
+              "name": "School of Civil Engineering; Harbin Institute of Technology; Harbin 150090 China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Computing and Mathematical Sciences; California Institute of Technology; Pasadena CA 91125 USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Structural Control and Health Monitoring"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            5,
+            29
+          ]
+        ]
+      },
+      "source_file": "077-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1002/stc.1889"
+    },
+    {
+      "entry_title": "A convergent point integral method for isotropic elliptic equations on a point cloud",
+      "doi": "10.1137/15m102592x",
+      "title": "A Convergent Point Integral Method for Isotropic Elliptic Equations on a Point Cloud",
+      "authors": [
+        {
+          "given": "Zhen",
+          "family": "Li",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Multiscale Modeling &amp; Simulation"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            1
+          ]
+        ]
+      },
+      "source_file": "078-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/15m102592x"
+    },
+    {
+      "entry_title": "Sparse Time-Frequency decomposition based on dictionary adaptation",
+      "doi": "10.1098/rsta.2015.0192",
+      "title": "Sparse time-frequency decomposition based on dictionary adaptation",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Applied and Comput. Math, MC 9-94, Caltech, Pasadena, CA 91125, USA"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing 100084, People’s Republic of China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            4,
+            13
+          ]
+        ]
+      },
+      "source_file": "079-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1098/rsta.2015.0192"
+    },
+    {
+      "entry_title": "Extracting a shape function for a signal with intrawave frequency modulation",
+      "doi": "10.1098/rsta.2015.0194",
+      "title": "Extracting a shape function for a signal with intra-wave frequency modulation",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Applied and Computational Mathematics, MC 9-94, Caltech, Pasadena, CA 91125, USA"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Mathematical Sciences Center, Tsinghua University, Beijing 100084, People’s Republic of China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            4,
+            13
+          ]
+        ]
+      },
+      "source_file": "080-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1098/rsta.2015.0194"
+    },
+    {
+      "entry_title": "On the Uniqueness of Sparse Time-Frequency Representation of Multiscale Data",
+      "doi": "10.1137/141002098",
+      "title": "On the Uniqueness of Sparse Time-Frequency Representation of Multiscale Data",
+      "authors": [
+        {
+          "given": "Chunguang",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Multiscale Modeling &amp; Simulation"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            1
+          ]
+        ]
+      },
+      "source_file": "081-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/141002098"
+    },
+    {
+      "entry_title": "Extraction of Intrawave Signals Using the Sparse Time-Frequency Representation Method",
+      "doi": "10.1137/140957767",
+      "title": "Extraction of Intrawave Signals Using the Sparse Time-Frequency Representation Method",
+      "authors": [
+        {
+          "given": "Peyman",
+          "family": "Tavallali",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Multiscale Modeling &amp; Simulation"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            1
+          ]
+        ]
+      },
+      "source_file": "082-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1137/140957767"
+    },
+    {
+      "entry_title": "Convergence of a Data-Driven Time-Frequency Analysis Method",
+      "doi": "10.1016/j.acha.2013.12.004",
+      "title": "Convergence of a data-driven time–frequency analysis method",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peyman",
+          "family": "Tavallali",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Applied and Computational Harmonic Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            9
+          ]
+        ]
+      },
+      "source_file": "084.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.acha.2013.12.004"
+    },
+    {
+      "entry_title": "Sparse time-frequency representation of nonlinear and nonstationary data",
+      "doi": "10.1007/s11425-013-4733-7",
+      "title": "Sparse time-frequency representation of nonlinear and nonstationary data",
+      "authors": [
+        {
+          "given": "Thomas Yizhao",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "ZuoQiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Science China Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            10,
+            17
+          ]
+        ]
+      },
+      "source_file": "085.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s11425-013-4733-7"
+    },
+    {
+      "entry_title": "A Multiscale Model Reduction Method for Partial Differential Equations",
+      "doi": "10.1051/m2an/2013115",
+      "title": "A Multiscale Model Reduction Method for Partial Differential Equations",
+      "authors": [
+        {
+          "given": "Maolin",
+          "family": "Ci",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "ESAIM: Mathematical Modelling and Numerical Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            2,
+            20
+          ]
+        ]
+      },
+      "source_file": "086-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1051/m2an/2013115"
+    },
+    {
+      "entry_title": "Data-Driven Time-Frequency Analysis",
+      "doi": "10.1016/j.acha.2012.10.001",
+      "title": "Data-driven time–frequency analysis",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Applied and Computational Harmonic Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            9
+          ]
+        ]
+      },
+      "source_file": "087-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.acha.2012.10.001"
+    },
+    {
+      "entry_title": "A Decadal Microwave Record of Tropical Air Temperature from AMSU-A/Aqua Observations",
+      "doi": "10.1007/s00382-013-1696-x",
+      "title": "A decadal microwave record of tropical air temperature from AMSU-A/aqua observations",
+      "authors": [
+        {
+          "given": "Yuan",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "King-Fai",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Yuk L.",
+          "family": "Yung",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Hartmut H.",
+          "family": "Aumann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Climate Dynamics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            2,
+            27
+          ]
+        ]
+      },
+      "source_file": "088-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s00382-013-1696-x"
+    },
+    {
+      "entry_title": "On Singularity Formation of a 3D Model for Incompressible Navier-Stokes Equations",
+      "doi": "10.1016/j.aim.2012.02.015",
+      "title": "On singularity formation of a 3D model for incompressible Navier–Stokes equations",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Advances in Mathematics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            6
+          ]
+        ]
+      },
+      "source_file": "090-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.aim.2012.02.015"
+    },
+    {
+      "entry_title": "Adaptive Data Analysis via Sparse Time-Frequency Representation",
+      "doi": "10.1142/s1793536911000647",
+      "title": "ADAPTIVE DATA ANALYSIS VIA SPARSE TIME-FREQUENCY REPRESENTATION",
+      "authors": [
+        {
+          "given": "THOMAS Y.",
+          "family": "HOU",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Applied and Computational Mathematics, Caltech, Pasadena, CA 91125, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "ZUOQIANG",
+          "family": "SHI",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Applied and Computational Mathematics, Caltech, Pasadena, CA 91125, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Advances in Adaptive Data Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            4
+          ]
+        ]
+      },
+      "source_file": "091-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1142/s1793536911000647"
+    },
+    {
+      "entry_title": "On Singularity Formation of a Nonlinear Nonlocal System",
+      "doi": "10.1007/s00205-010-0319-5",
+      "title": "On Singularity Formation of a Nonlinear Nonlocal System",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Congming",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Shu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xinwei",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Archive for Rational Mechanics and Analysis"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2010,
+            4,
+            20
+          ]
+        ]
+      },
+      "source_file": "092.json",
+      "source_url": "https://api.crossref.org/works/10.1007/s00205-010-0319-5"
+    },
+    {
+      "entry_title": "An Efficient Semi-Implicit Immersed Boundary Method for the Navier-Stokes Equations",
+      "doi": "10.1016/j.jcp.2008.07.005",
+      "title": "An efficient semi-implicit immersed boundary method for the Navier–Stokes equations",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            10
+          ]
+        ]
+      },
+      "source_file": "093-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.jcp.2008.07.005"
+    },
+    {
+      "entry_title": "Removing the Stiffness of Elastic Force from the Immersed Boundary Method for the 2D Stokes Equations",
+      "doi": "10.1016/j.jcp.2008.03.002",
+      "title": "Removing the stiffness of elastic force from the immersed boundary method for the 2D Stokes equations",
+      "authors": [
+        {
+          "given": "Thomas Y.",
+          "family": "Hou",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Journal of Computational Physics"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            11
+          ]
+        ]
+      },
+      "source_file": "094-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1016/j.jcp.2008.03.002"
+    },
+    {
+      "entry_title": "Linear instability of two-dimensional low-amplitude gap solitons near band edges in periodic media",
+      "doi": "10.1103/physreva.78.063812",
+      "title": "Linear instability of two-dimensional low-amplitude gap solitons near band edges in periodic media",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jiandong",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zhigang",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jianke",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Physical Review A"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            12,
+            5
+          ]
+        ]
+      },
+      "source_file": "095-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1103/physreva.78.063812"
+    },
+    {
+      "entry_title": "Solitary waves bifurcated from Bloch-band edges in two- dimensional periodic media",
+      "doi": "10.1103/physreve.75.056602",
+      "title": "Solitary waves bifurcated from Bloch-band edges in two-dimensional periodic media",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianke",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Physical Review E"
+      ],
+      "type": "journal-article",
+      "published": {
+        "date-parts": [
+          [
+            2007,
+            5,
+            3
+          ]
+        ]
+      },
+      "source_file": "096.json",
+      "source_url": "https://api.crossref.org/works/10.1103/physreve.75.056602"
+    },
+    {
+      "entry_title": "Adaptive Momentum by Momentum for Deep Neural Network Training",
+      "doi": "10.1145/3770855.3817666",
+      "title": "Adaptive Momentum by Momentum for Deep Neural Network Training",
+      "authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5024-1900",
+          "authenticated-orcid": false,
+          "given": "Tao",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "National University of Defense Technology, Changsha, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1728-7314",
+          "authenticated-orcid": false,
+          "given": "Huaming",
+          "family": "Ling",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9122-0302",
+          "authenticated-orcid": false,
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Yau Mathematical Sciences Center, Tsinghua University, Beijing, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9743-2034",
+          "authenticated-orcid": false,
+          "given": "Dongsheng",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "National University of Defense Technology, Changsha, Hunan, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4848-4791",
+          "authenticated-orcid": false,
+          "given": "Bao",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Mathematics, University of Utah, Salt Lake City, UT, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            8
+          ]
+        ]
+      },
+      "source_file": "097-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1145/3770855.3817666"
+    },
+    {
+      "entry_title": "Few-shot Non-line-of-sight Imaging with Signal-surface Collaborative Regularization",
+      "doi": "10.1109/cvpr52729.2023.01278",
+      "title": "Few-Shot Non-Line-of-Sight Imaging with Signal-Surface Collaborative Regularization",
+      "authors": [
+        {
+          "given": "Xintong",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Leping",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "source_file": "099-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/cvpr52729.2023.01278"
+    },
+    {
+      "entry_title": "Non-line-of-sight Imaging with Signal Superresolution Network",
+      "doi": "10.1109/cvpr52729.2023.01671",
+      "title": "Non-Line-of-Sight Imaging with Signal Superresolution Network",
+      "authors": [
+        {
+          "given": "Jianyu",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xintong",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Leping",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lingyun",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xing",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tsinghua University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "source_file": "100-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/cvpr52729.2023.01671"
+    },
+    {
+      "entry_title": "M2N: Mesh Movement Networks for PDE Solvers",
+      "doi": "10.52202/068431-0522",
+      "title": "M2N: Mesh Movement Networks for PDE Solvers",
+      "authors": [
+        {
+          "given": "Wenbin",
+          "family": "Song",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mingrui",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Joseph G",
+          "family": "Wallwork",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junpeng",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zheng",
+          "family": "Tian",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Fanglei",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Matthew",
+          "family": "Piggott",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junqing",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiang",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jun",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "Advances in Neural Information Processing Systems 35"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "source_file": "101-retry.json",
+      "source_url": "https://api.crossref.org/works/10.52202/068431-0522"
+    },
+    {
+      "entry_title": "Auxiliary Training: Towards Accurate and Robust Models",
+      "doi": "10.1109/cvpr42600.2020.00045",
+      "title": "Auxiliary Training: Towards Accurate and Robust Models",
+      "authors": [
+        {
+          "given": "Linfeng",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Muzhou",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tong",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chenglong",
+          "family": "Bao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kaisheng",
+          "family": "Ma",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            6
+          ]
+        ]
+      },
+      "source_file": "105-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/cvpr42600.2020.00045"
+    },
+    {
+      "entry_title": "Scalable low dimensional manifold model in the reconstruction of noisy and incomplete hyperspectral images",
+      "doi": "10.1109/whispers.2018.8747117",
+      "title": "Scalable Low Dimensional Manifold Model In The Reconstruction Of Noisy And Incomplete Hyperspectral Images",
+      "authors": [
+        {
+          "given": "Wei",
+          "family": "Zhu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Stanley",
+          "family": "Osher",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "2018 9th Workshop on Hyperspectral Image and Signal Processing: Evolution in Remote Sensing (WHISPERS)"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            9
+          ]
+        ]
+      },
+      "source_file": "108-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/whispers.2018.8747117"
+    },
+    {
+      "entry_title": "A Harmonic Extension Approach for Collaborative Ranking",
+      "doi": "10.34385/proc.29.a3l-e-2-1",
+      "title": "A Harmonic Extension Approach for Collaborative Ranking",
+      "venue": [
+        "IEICE Proceeding Series 29, NOLTA 2017"
+      ],
+      "type": "proceedings-article",
+      "source_url": "https://doi.org/10.34385/proc.29.a3l-e-2-1",
+      "evidence_note": "Verified in the earlier 2026-12-11 publication audit. Rechecked DOI resolver redirect to the matching IEICE NOLTA 2017 session A3L-E-2-1; publisher destination returned HTTP 403. Crossref lookup returned 404; not claimed as a Crossref record.",
+      "prior_audit": "Gauss-Stokes/zuoqiang_shi_publications_audit_2026-12-11.md",
+      "resolved_url": "https://www.ieice.org/publications/proceedings/summary.php?iconf=NOLTA&session_num=A3L-E-2&number=A3L-E-2-1&year=2017"
+    },
+    {
+      "entry_title": "New gap solitons in two-dimensional photonic lattices",
+      "doi": "10.1109/cleo.2007.4453576",
+      "title": "New gap solitons in two-dimensional photonic lattices",
+      "authors": [
+        {
+          "given": "Zuoqiang",
+          "family": "Shi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jianke",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Cibo",
+          "family": "Lou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Zhigang",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "venue": [
+        "2007 Conference on Lasers and Electro-Optics (CLEO)"
+      ],
+      "type": "proceedings-article",
+      "published": {
+        "date-parts": [
+          [
+            2007,
+            5
+          ]
+        ]
+      },
+      "source_file": "111-retry.json",
+      "source_url": "https://api.crossref.org/works/10.1109/cleo.2007.4453576"
+    }
+  ]
+}
